@@ -6,7 +6,7 @@
 | **Repository** | CaseForge |
 | **Team** | Team 5 |
 | **Development Period** | Fall 2026 Semester |
-| **Last Updated** | 18 November 2026 |
+| **Last Updated** | 30 November 2026 |
 
 These are the working agreements the team follows for the whole semester. They sit on top of the course rules on data, attribution and repositories, which we follow in every case. We update this document when something stops working.
 
@@ -14,7 +14,7 @@ These are the working agreements the team follows for the whole semester. They s
 
 ## Meetings
 
-- The team will have regular meetings. Regular meeting time: **TBD**.
+- The team will have regular meetings. Regular meeting time: Thursdays at 10 pm (Korea time) on Zoom.
 - Team members should inform the team in advance if they cannot attend.
 - Important decisions will be recorded after meetings and shared with everyone, including anyone who missed the meeting.
 

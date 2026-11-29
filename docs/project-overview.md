@@ -305,7 +305,7 @@ To keep the Baseline on track, the following are out of scope for now:
 - **Client confidential or internal company data.**
 - **Training or fine-tuning our own model.** We use a hosted model through an API.
 - **Stretch features** until every Baseline and Target item works.
-- Which Stretch features we attempt, if any: **TBD**, depending on progress.
+- Stretch features attempted: **S1** (images placed beside their section) and **S2** (flags weak input) are built; **S3** (batch generation) and **S4** (more than one language) are not started. Details and status are in the [Definition of Done](definition-of-done.md).
 
 ## 15. Data Sources
 
@@ -445,7 +445,7 @@ The main risk is no longer whether the product can be built — it is built, dep
 
 To reduce it, the next test is T-05b: planted claims written as inferences rather than as invented numbers, run on the same three inputs. After that, the three real project inputs from BT-2, which is blocked on permission (Q-001, Q-005) and is the single oldest open item in the project.
 
-Details that are still undecided are marked **TBD** and tracked in the [Question Log](question-log.md).
+Details that are still undecided are tracked in the [Question Log](question-log.md).
 
 ## 22. Project Documentation
 

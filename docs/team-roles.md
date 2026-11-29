@@ -9,7 +9,7 @@
 | **Members** | 5 |
 | **Status** | Built and deployed — live at https://caseforge-rcdu.onrender.com; real-input runs (B4) outstanding |
 | **Development Period** | Fall 2026 Semester |
-| **Last Updated** | 26 November 2026 |
+| **Last Updated** | 30 November 2026 |
 
 ---
 
@@ -59,7 +59,7 @@
 
 ### Current Tasks (October 2026)
 
-- Agree target dates for the remaining Baseline tasks BT-1 to BT-8, which are currently TBD.
+- Track the status of the Baseline tasks BT-1 to BT-8 in the [Definition of Done](definition-of-done.md).
 - Coordinate the midterm Business Plan draft and its submission.
 - Keep the Question Log up to date as decisions are made.
 - Track progress against the Baseline and report blockers early.
