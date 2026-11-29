@@ -86,10 +86,10 @@ Full details, usage conditions and open questions in [Data Sources](./docs/data-
 
 | Source | Origin / URL | Usage conditions | Collected | Personal data | Preprocessing |
 |---|---|---|---|---|---|
-| HumbleBeeAI project information | HumbleBeeAI (via the project pool) | Only projects cleared for external sharing; no client-confidential or internal data | Not yet obtained — **TBD** | To be checked; client and employee names removed before use | Convert to text, label clean/messy, write a fact list |
+| HumbleBeeAI project information | HumbleBeeAI (via the project pool) | Only projects cleared for external sharing; no client-confidential or internal data | Not used — not obtained before the demo | Not applicable, since no data was received; names would be removed before any use | Convert to text, label clean/messy, write a fact list |
 | Team-constructed project information | Written by Team 5 | None — created by us | From October 2026, ongoing | None — invented company and people names | Same as above |
 | Team's own project material | Team 5 | Used with all members' agreement; private details excluded | From September 2026 | Team member names only, by agreement | Same as above |
-| Classmates' project material | Other course teams | Only with that team's permission; not published without agreement | Not yet obtained — **TBD** | Names removed or replaced unless the team asks otherwise | Same as above |
+| Classmates' project material | Other course teams | Only with that team's permission; not published without agreement | Not used so far — no team has been asked yet | Not applicable; names would be removed or replaced unless the team asks otherwise | Same as above |
 
 **Public pages:** a Verified link shows the approved sentences and, by default, the quotes behind them to anyone with the link; the owner can mask the quotes, show check results only, hide or anonymize the client, or unpublish. Client sign-off stores the name the client types. Notion: with **Connect Notion** the user picks pages in Notion's own picker and the tokens are stored encrypted for the workspace until someone clicks Disconnect; with an integration secret, the secret is used once and never stored. Details in [Data Sources](./docs/data-sources.md).
 
@@ -168,7 +168,7 @@ API keys are never committed. Keys live in `.env`, which is excluded by `.gitign
 
 **Measured:** the planted-claim test has been run with Gemini as well as offline. On 31 October 2026, `gemini-3.5-flash-lite`, 3 team-constructed inputs × 3 repeats: **all 20 planted errors caught in every repeat (60 of 60 observations), and no false flags on 109 genuine sentences.** Full log: [`tests/results.md`](./tests/results.md); raw output in `eval/results/`.
 
-**Automated suite:** 119 tests pass offline (22 November 2026, author's run).
+**Automated suite:** 119 tests pass offline (28 November 2026, Abdulaziz's run: 119 passed in 20.7 s, Windows 11, Python 3.14.2; the independent clean-clone run is still pending).
 
 **Live:** the website runs at **https://caseforge-rcdu.onrender.com** (Render + Neon Postgres). Setup in [docs/DEPLOY.md](./docs/DEPLOY.md). Auto-deploy from GitHub stopped working after 17 November, so deploys are manual for now (**Q-024**).
 
