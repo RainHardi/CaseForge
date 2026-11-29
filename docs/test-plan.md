@@ -9,7 +9,7 @@
 | **Status** | 119 automated tests plus T-05, T-07, T-08, T-09 run on team-constructed inputs; T-02, T-04, T-06 and T-10 not run |
 | **Last Updated** | 30 November 2026 |
 
-This document explains what we plan to test, how we'll test it, and what counts as success. It follows our project's [Definition of Done](definition-of-done.md) (Baseline, Target, Stretch). Details we haven't decided yet are marked **TBD**.
+This document explains what we plan to test, how we'll test it, and what counts as success. It follows our project's [Definition of Done](definition-of-done.md) (Baseline, Target, Stretch). Details we have not decided are marked **Not planned**.
 
 > [!IMPORTANT]
 > **Test status: the product is built, deployed and covered by 119 automated tests.** T-05 (planted claims), T-07 (approval lock) and T-08/T-09 (output layout) have been run on team-constructed inputs and are recorded in [`tests/results.md`](../tests/results.md). T-02, T-04, T-06 and T-10 have **not** been run, and nothing has been tested on a real client project. Current status and the next tests are in [Section 12](#12-test-status-and-next-steps).
@@ -149,7 +149,7 @@ These must all pass before we move on to Target work.
 | Test ID | What We Test | How | Pass When |
 |---|---|---|---|
 | T-11 | Multiple output formats | Generate a PDF case study, portfolio page, one-page summary, and partner presentation from one project record | All four are produced and all pass the claim check |
-| T-12 | Brand rules | Check outputs against a written checklist for tone, structure, and layout (checklist: **TBD**) | Every checklist item passes |
+| T-12 | Brand rules | Check outputs against a written checklist for tone, structure, and layout (checklist: not planned) | Every checklist item passes |
 | T-13 | Messy input | Run rough notes and pasted conversations instead of the form | Output quality and faithfulness match the clean-input results |
 | T-14 | Outside user test | Someone outside our team uses CaseForge **without instructions** while we watch | They finish a case study on their own. We record everything that broke or confused them |
 | T-15 | Time comparison | Time someone writing a case study by hand vs. with CaseForge, for the same project | Both times are **measured**, not estimated, and reported honestly |
@@ -165,7 +165,7 @@ Only if all Baseline and Target tests pass.
 | T-16 | Image placement | Images appear next to the text they relate to, not stacked at the end |
 | T-17 | Weak input flags | CaseForge warns the user about weak input (e.g. "no measurable result was provided") before generating |
 | T-18 | Batch generation | Several projects are processed in one run, and each passes the claim check |
-| T-19 | Other languages | Output in a second language passes the claim check (language: **TBD**) |
+| T-19 | Other languages | Output in a second language passes the claim check (language: not planned; English only, see Stretch S4) |
 
 ---
 
@@ -214,7 +214,7 @@ Rules we follow:
 | Target development | T-11 to T-15, plus re-running Baseline tests after changes |
 | Before the final demo | Full re-run of every test we claim passes |
 
-Exact dates: **TBD**, to be set with the PM.
+Exact dates: not fixed; the tests are run in the order shown above.
 
 ---
 
