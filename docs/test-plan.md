@@ -7,7 +7,7 @@
 | **Team** | Team 5 |
 | **Reviewer** | Abdulaziz (AI / Engineering) |
 | **Status** | 119 automated tests plus T-05, T-07, T-08, T-09 run on team-constructed inputs; T-02, T-04, T-06 and T-10 not run |
-| **Last Updated** | 26 November 2026 |
+| **Last Updated** | 30 November 2026 |
 
 This document explains what we plan to test, how we'll test it, and what counts as success. It follows our project's [Definition of Done](definition-of-done.md) (Baseline, Target, Stretch). Details we haven't decided yet are marked **TBD**.
 
@@ -40,7 +40,7 @@ We test with the project inputs described in [data-sources.md](data-sources.md).
 
 **Fact list:** for every test input, we write down by hand the facts it actually states (the "fact list"). This is what we compare the generated case study against. The fact list is written *before* we run the input through CaseForge, so the output can't influence it.
 
-Baseline needs at least **three real project inputs** working end to end. Total size of the test set: **TBD**.
+Baseline needs at least **three real project inputs** working end to end. So far the test set is 3 team-written inputs (T-05, each run 3 times); no real project inputs yet (T-10).
 
 ---
 
@@ -171,7 +171,7 @@ Only if all Baseline and Target tests pass.
 
 ## 7. Other Checks
 
-- **Consistent structured output:** the AI's output must be in the right shape *every* time, not most of the time. We'll run each test input several times (number: **TBD**) and record any run where the output couldn't be parsed.
+- **Consistent structured output:** the AI's output must be in the right shape *every* time, not most of the time. We'll run each test input several times (number: **3**) and record any run where the output couldn't be parsed.
 - **Layout with different input lengths:** the very short and very long inputs are checked visually in the final PDF.
 - **Free-tier limits:** we record any rate-limit errors from the Gemini free tier during testing.
 

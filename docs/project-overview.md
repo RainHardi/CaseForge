@@ -10,7 +10,7 @@
 | **Team** | Team 5 |
 | **Development Period** | Fall 2026 Semester |
 | **Status** | Built and deployed — live at https://caseforge-rcdu.onrender.com; real-input runs (B4) outstanding |
-| **Last Updated** | 26 November 2026 |
+| **Last Updated** | 30 November 2026 |
 
 ---
 
@@ -311,10 +311,10 @@ To keep the Baseline on track, the following are out of scope for now:
 
 | Source | Access Status |
 |---|---|
-| HumbleBeeAI projects cleared for external sharing | TBD, not yet requested |
+| HumbleBeeAI projects cleared for external sharing | Not used; not obtained before the demo |
 | Project information constructed by our team (clean and messy) | Available |
 | Our own project material | Available |
-| Classmates' project material (with permission) | TBD, permission needed |
+| Classmates' project material (with permission) | Not used so far; no team asked yet |
 
 We will not use client confidential material, internal company data, or protected information. Full details, usage conditions, collection dates and open questions are in [Data Sources](data-sources.md).
 
@@ -465,7 +465,7 @@ Details that are still undecided are marked **TBD** and tracked in the [Question
 
 - HumbleBeeAI, *HBAI Capstone Project Pool*, S1: Case Study & Portfolio Generator ([project tab](HBAI_Capstone_project_pools.pdf))
 - Victoria Kim and Seunghyun Ko, *Inha Capstone Project Documentation Guide*, Capstone Design Course, Inha University, Fall 2026
-- Google AI Studio / Gemini API documentation (link TBD)
+- Google AI Studio / Gemini API documentation (https://ai.google.dev/gemini-api/docs)
 - ReportLab documentation (https://docs.reportlab.com/); WeasyPrint was considered and rejected (Q-012)
 
 ---
