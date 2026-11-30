@@ -22,7 +22,7 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - run: python -m pytest -q          # offline: the model is stubbed, no key needed
+      - run: python -m pytest -q tests    # offline: the model is stubbed, no key needed. Only tests/: the root test_connection.py is a manual Gemini key check
 
   deploy:
     needs: test                           # a failing test blocks the deploy
